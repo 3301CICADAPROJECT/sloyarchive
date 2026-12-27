@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Лист 2 из 12 — Второй Слой</title>
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" href="/assets/symbol.svg" type="image/svg+xml">
+</head>
+<body>
+<main>
+<img class="symbol" src="/assets/symbol.svg" alt="">
+<h1>ЛИСТ 2 ИЗ 12</h1>
+<p class="kicker">КЛЮЧ И СООБЩЕНИЕ</p>
+<p>Здесь лежит ключ и сообщение. Подпись важнее слов.</p>
+<ul class="files">
+<li><a href="/list1/sloy_pub.asc">sloy_pub.asc</a> <span class="what">— открытый ключ</span></li>
+<li><a href="/list1/message.txt">message.txt</a> <span class="what">— сообщение</span></li>
+<li><a href="/list1/message.txt.asc">message.txt.asc</a> <span class="what">— подпись</span></li>
+</ul>
+<p class="fp">Отпечаток ключа:<br>3584 02DA 7D84 0B95 EC90 84A4 50E3 5C02 5E00 AD76</p>
+<pre class="block">gpg --import sloy_pub.asc
+gpg --verify message.txt.asc message.txt</pre>
+<p class="note">gpg / Kleopatra</p>
+<footer><a href="/about">О проекте</a></footer>
+</main>
+</body>
+</html>
